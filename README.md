@@ -39,8 +39,8 @@ Make sure you have [Node.js](https://nodejs.org/) (version 18 or higher recommen
 
 1. Clone or download the repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/<divyansharma-sys>/<e-commerce-web>.git
+   cd <Divyansh Sharma>
    ```
 
 2. Install dependencies:
